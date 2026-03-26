@@ -1,0 +1,17 @@
+# Core
+numpy>=1.24.0
+asyncio-throttle>=1.0.2
+
+# WebSocket (modo LIVE)
+websockets>=12.0
+aiohttp>=3.9.0
+
+# Web3 / Polygon (modo LIVE)
+web3>=6.15.0
+
+# Análisis y backtesting
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Utilidades
+python-dotenv>=1.0.0

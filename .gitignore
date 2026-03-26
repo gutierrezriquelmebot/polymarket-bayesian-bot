@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# Credenciales — NUNCA subir al repo
+.env
+*.key
+secrets.txt
+private_key.txt
+
+# Logs del bot
+bot.log
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
